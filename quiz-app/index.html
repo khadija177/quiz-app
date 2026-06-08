@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div id="loginBox" class="center">
+  <h1>Quiz Login</h1>
+  <input type="text" id="username" placeholder="Enter Your Name">
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- QUIZ BOX -->
+<div id="quizBox" class="hidden">
+  <div class="top-bar">
+    <h2 id="userDisplay"></h2>
+    <div id="timer">Time: 00:00</div>
+  </div>
+
+  <div id="questionBox"></div>
+
+  <div id="optionsBox"></div>
+
+  <button onclick="nextQuestion()" id="nextBtn">Next</button>
+</div>
+
+<!-- RESULT BOX -->
+<div id="resultBox" class="center hidden">
+  <h1>Quiz Result</h1>
+  <p id="resultText"></p>
+  <button onclick="location.reload()">Restart</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
